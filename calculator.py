@@ -9,4 +9,7 @@ def divide(a,b):
     return"cannot divide"
   return a/b
 if ___name___ == "___main___":
-print(add(3,4))
+  print(add(3,4))
+  print(sub(3,4))
+  print(mul(3,4))
+  print(divide(10,5))
